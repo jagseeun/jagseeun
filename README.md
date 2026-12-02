@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11719C,100:11719C&height=120" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4F6E,50:11719C,100:5AAFD0&height=120" />
 </div>
 <div align="center">
 <h1>hello, jagseeun world!</h1>
@@ -26,41 +26,41 @@
  
 <h3>Backend</h3>
  
-<img src="https://img.shields.io/badge/Python-11719C?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Python-0B4F6E?style=flat-square&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/FastAPI-11719C?style=flat-square&logo=fastapi&logoColor=white">
-<img src="https://img.shields.io/badge/SQLAlchemy-11719C?style=flat-square&logo=sqlalchemy&logoColor=white">
+<img src="https://img.shields.io/badge/SQLAlchemy-2386B4?style=flat-square&logo=sqlalchemy&logoColor=white">
 <img src="https://img.shields.io/badge/Alembic-11719C?style=flat-square">
-<img src="https://img.shields.io/badge/Celery-11719C?style=flat-square&logo=celery&logoColor=white">
+<img src="https://img.shields.io/badge/Celery-0B4F6E?style=flat-square&logo=celery&logoColor=white">
 <img src="https://img.shields.io/badge/Pytest-11719C?style=flat-square&logo=pytest&logoColor=white">
 <h3>Infra & DevOps</h3>
  
-<img src="https://img.shields.io/badge/Linux-11719C?style=flat-square&logo=linux&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-2386B4?style=flat-square&logo=linux&logoColor=white">
 <img src="https://img.shields.io/badge/Docker-11719C?style=flat-square&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/gVisor-11719C?style=flat-square">
+<img src="https://img.shields.io/badge/gVisor-0B4F6E?style=flat-square">
 <img src="https://img.shields.io/badge/cgroup_v2-11719C?style=flat-square">
-<img src="https://img.shields.io/badge/NVIDIA_CDI-11719C?style=flat-square&logo=nvidia&logoColor=white">
+<img src="https://img.shields.io/badge/NVIDIA_CDI-2386B4?style=flat-square&logo=nvidia&logoColor=white">
 <img src="https://img.shields.io/badge/Bash-11719C?style=flat-square&logo=gnubash&logoColor=white">
-<img src="https://img.shields.io/badge/Prometheus-11719C?style=flat-square&logo=prometheus&logoColor=white">
+<img src="https://img.shields.io/badge/Prometheus-0B4F6E?style=flat-square&logo=prometheus&logoColor=white">
 <img src="https://img.shields.io/badge/Tailscale-11719C?style=flat-square&logo=tailscale&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub_Actions-11719C?style=flat-square&logo=githubactions&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub_Actions-2386B4?style=flat-square&logo=githubactions&logoColor=white">
 <h3>Database</h3>
  
 <img src="https://img.shields.io/badge/PostgreSQL-11719C?style=flat-square&logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/Redis-11719C?style=flat-square&logo=redis&logoColor=white">
+<img src="https://img.shields.io/badge/Redis-0B4F6E?style=flat-square&logo=redis&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-11719C?style=flat-square&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/Oracle-11719C?style=flat-square&logo=oracle&logoColor=white">
+<img src="https://img.shields.io/badge/Oracle-2386B4?style=flat-square&logo=oracle&logoColor=white">
 <img src="https://img.shields.io/badge/SQLite-11719C?style=flat-square&logo=sqlite&logoColor=white">
 <h3>Frontend</h3>
  
-<img src="https://img.shields.io/badge/React-11719C?style=flat-square&logo=react&logoColor=white">
+<img src="https://img.shields.io/badge/React-0B4F6E?style=flat-square&logo=react&logoColor=white">
 <img src="https://img.shields.io/badge/TypeScript-11719C?style=flat-square&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-11719C?style=flat-square&logo=javascript&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-2386B4?style=flat-square&logo=javascript&logoColor=white">
 <img src="https://img.shields.io/badge/HTML5-11719C?style=flat-square&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-11719C?style=flat-square&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-0B4F6E?style=flat-square&logo=css3&logoColor=white">
 <h3>Tools</h3>
  
 <img src="https://img.shields.io/badge/Git-11719C?style=flat-square&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-11719C?style=flat-square&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-2386B4?style=flat-square&logo=github&logoColor=white">
 </div>
 <br>
 <div align="center">
